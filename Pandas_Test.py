@@ -1,19 +1,3 @@
-# FINAL PANDAS TEST - 15 QUESTIONS WITH SOLUTIONS
-# Beginner-friendly student version
-#
-# Before running:
-# 1. Install pandas: pip install pandas
-# 2. Keep your dataset CSV in the same folder as this Python file.
-# 3. Change the input file name below to your actual CSV file name.
-#
-# Assumption:
-# The CSV contains these columns:
-# political_leader, country_long, continent, military_rank, city, currency
-#
-# The code assumes political_leader contains a four-digit year somewhere
-# in the text, for example: "Narendra Modi 2014".
-# If your dataset uses a different format, adjust the year extraction pattern.
-
 
 import pandas as pd
 
